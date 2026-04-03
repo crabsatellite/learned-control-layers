@@ -1,0 +1,8 @@
+{
+  "domain": "sat",
+  "total_timesteps": 200000,
+  "seed": 42,
+  "reward_type": "shaped",
+  "max_steps": 50,
+  "run_name": "sat_ppo_20260403_101738_s42"
+}

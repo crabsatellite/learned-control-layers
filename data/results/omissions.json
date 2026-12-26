@@ -1,0 +1,550 @@
+{
+  "omissions": [
+    {
+      "omitted": 0,
+      "sets": 1,
+      "nonpositive": 0,
+      "at_most_10pct": 0,
+      "low_witness_kept": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "high_witness_kept": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "omitted": 1,
+      "sets": 18,
+      "nonpositive": 0,
+      "at_most_10pct": 0,
+      "low_witness_kept": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "high_witness_kept": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "omitted": 2,
+      "sets": 153,
+      "nonpositive": 0,
+      "at_most_10pct": 0,
+      "low_witness_kept": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "high_witness_kept": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "omitted": 3,
+      "sets": 816,
+      "nonpositive": 0,
+      "at_most_10pct": 0,
+      "low_witness_kept": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        15,
+        16,
+        17
+      ],
+      "high_witness_kept": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "omitted": 4,
+      "sets": 3060,
+      "nonpositive": 0,
+      "at_most_10pct": 7,
+      "low_witness_kept": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        12,
+        13,
+        15,
+        16,
+        17
+      ],
+      "high_witness_kept": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "omitted": 5,
+      "sets": 8568,
+      "nonpositive": 0,
+      "at_most_10pct": 60,
+      "low_witness_kept": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        12,
+        13,
+        15,
+        16,
+        17
+      ],
+      "high_witness_kept": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "omitted": 6,
+      "sets": 18564,
+      "nonpositive": 0,
+      "at_most_10pct": 304,
+      "low_witness_kept": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        13,
+        15,
+        16,
+        17
+      ],
+      "high_witness_kept": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "omitted": 7,
+      "sets": 31824,
+      "nonpositive": 0,
+      "at_most_10pct": 928,
+      "low_witness_kept": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        13,
+        15,
+        16,
+        17
+      ],
+      "high_witness_kept": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        10,
+        11,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "omitted": 8,
+      "sets": 43758,
+      "nonpositive": 0,
+      "at_most_10pct": 1935,
+      "low_witness_kept": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        13,
+        15,
+        16,
+        17
+      ],
+      "high_witness_kept": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        10,
+        11,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "omitted": 9,
+      "sets": 48620,
+      "nonpositive": 0,
+      "at_most_10pct": 3129,
+      "low_witness_kept": [
+        2,
+        5,
+        7,
+        8,
+        9,
+        13,
+        15,
+        16,
+        17
+      ],
+      "high_witness_kept": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        10,
+        11,
+        14,
+        15
+      ]
+    },
+    {
+      "omitted": 10,
+      "sets": 43758,
+      "nonpositive": 1,
+      "at_most_10pct": 3939,
+      "low_witness_kept": [
+        2,
+        7,
+        8,
+        9,
+        13,
+        15,
+        16,
+        17
+      ],
+      "high_witness_kept": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        10,
+        11,
+        14
+      ]
+    },
+    {
+      "omitted": 11,
+      "sets": 31824,
+      "nonpositive": 21,
+      "at_most_10pct": 3736,
+      "low_witness_kept": [
+        2,
+        7,
+        8,
+        9,
+        13,
+        15,
+        16
+      ],
+      "high_witness_kept": [
+        0,
+        1,
+        4,
+        6,
+        10,
+        11,
+        14
+      ]
+    },
+    {
+      "omitted": 12,
+      "sets": 18564,
+      "nonpositive": 83,
+      "at_most_10pct": 2687,
+      "low_witness_kept": [
+        2,
+        7,
+        9,
+        13,
+        15,
+        16
+      ],
+      "high_witness_kept": [
+        0,
+        4,
+        6,
+        10,
+        11,
+        14
+      ]
+    },
+    {
+      "omitted": 13,
+      "sets": 8568,
+      "nonpositive": 143,
+      "at_most_10pct": 1489,
+      "low_witness_kept": [
+        2,
+        7,
+        9,
+        13,
+        15
+      ],
+      "high_witness_kept": [
+        0,
+        4,
+        6,
+        11,
+        14
+      ]
+    },
+    {
+      "omitted": 14,
+      "sets": 3060,
+      "nonpositive": 128,
+      "at_most_10pct": 651,
+      "low_witness_kept": [
+        2,
+        7,
+        13,
+        15
+      ],
+      "high_witness_kept": [
+        0,
+        6,
+        11,
+        14
+      ]
+    },
+    {
+      "omitted": 15,
+      "sets": 816,
+      "nonpositive": 63,
+      "at_most_10pct": 218,
+      "low_witness_kept": [
+        7,
+        13,
+        15
+      ],
+      "high_witness_kept": [
+        0,
+        11,
+        14
+      ]
+    },
+    {
+      "omitted": 16,
+      "sets": 153,
+      "nonpositive": 19,
+      "at_most_10pct": 46,
+      "low_witness_kept": [
+        7,
+        15
+      ],
+      "high_witness_kept": [
+        0,
+        14
+      ]
+    },
+    {
+      "omitted": 17,
+      "sets": 18,
+      "nonpositive": 5,
+      "at_most_10pct": 7,
+      "low_witness_kept": [
+        7
+      ],
+      "high_witness_kept": [
+        0
+      ]
+    }
+  ],
+  "top_k": [
+    [
+      1,
+      1118,
+      0.2366137566137566
+    ],
+    [
+      2,
+      2126,
+      0.44994708994708993
+    ],
+    [
+      4,
+      3305,
+      0.6994708994708995
+    ]
+  ],
+  "positive_count": 13,
+  "seed_totals": [
+    1895,
+    1640,
+    1190
+  ],
+  "tested": 262143
+}
